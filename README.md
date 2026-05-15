@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Bhagath Surendran 👋
 
-<!--
-**Bhagathsurendran/Bhagathsurendran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full Stack Developer | MCA Graduate | AI Enthusiast
 
-Here are some ideas to get you started:
+### Skills
+- Python
+- Django
+- Java
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+- Edufence
+- Authora
+- JR_SYSTEM
+- Ruji-main
+
+### Currently Learning
+- Advanced Full Stack Development
+- AI / Machine Learning
+- System Design
+
+### Connect with Me
+LinkedIn: https://linkedin.com/in/bhagath-surendran
+
+### About Me
+I build practical software solutions and enjoy learning new technologies.
